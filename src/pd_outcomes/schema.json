@@ -1,0 +1,62 @@
+{
+  "id": "Patient ID",
+  "targets": {
+    "major_complications": {"column": "Major Complications (Clavien-Dindo >= III) (Y/N)"},
+    "blood_loss": {"column": "Estimated Blood Loss (EBL) (mL)", "at_least": 300},
+    "length_of_stay": {"column": "Length of Stay (days)", "at_least": 7}
+  },
+  "numeric_labels": {"No Mass Lesion": 0},
+  "features": {
+    "preop": {
+      "numeric": [
+        "Age (at time of surgery) (years)",
+        "ASA Classification",
+        "BMI (kg/m^2)",
+        "CA 19-9 (Initial Diagnosis)",
+        "Charlson Comorbidity Index",
+        "Dilation of Pancreatic Duct (mm)",
+        "Pre-op Tumor Size (cm)",
+        "T. Bili",
+        "Tampa Score"
+      ],
+      "binary": [
+        "Alcoholism (Y/N)",
+        "Bile duct Stricture",
+        "Diabetes (Y/N)",
+        "Evidence of CT Nodal Disease",
+        "Evidence of CT Vascular Involvement",
+        "Family History of Cancer (Y/N)",
+        "Hypertension",
+        "Jaundice",
+        "Neoadjuvant Therapy (Y/N)",
+        "Pancreatitis (y/n)",
+        "Prior Abdominal Operation (Y/N)",
+        "Prior RUQ/Foregut Operation",
+        "Sex (M/F)",
+        "Smoking (Y/N)"
+      ]
+    },
+    "intraop": {
+      "numeric": [
+        "Estimated Blood Loss (EBL) (mL)",
+        "Operative Duration (minutes)"
+      ],
+      "binary": [
+        "Intraoperative Complications (Y/N)",
+        "Portovenous Resection",
+        "Unplanned Conversion to 'Open' (Y/N)"
+      ]
+    },
+    "pathology": {
+      "numeric": [
+        "Intra-op Tumor size (cm) --> Primary Diameter",
+        "Lymph Nodes Harvested - Nodes Taken"
+      ],
+      "binary": [
+        "Lymphovascular Invasion (Y/N)",
+        "Perineural Invasion (Y/N)",
+        "R0 Resection Margin (Y/N)"
+      ]
+    }
+  }
+}

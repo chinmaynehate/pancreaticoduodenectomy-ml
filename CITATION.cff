@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: If you use this code, please cite the abstract below.
+title: pancreaticoduodenectomy-ml
+type: software
+authors:
+  - family-names: Nehate
+    given-names: Chinmay
+license: MIT
+repository-code: https://github.com/chinmaynehate/pancreaticoduodenectomy-ml
+keywords:
+  - pancreaticoduodenectomy
+  - Whipple procedure
+  - pancreatic cancer
+  - machine learning
+  - outcomes
+preferred-citation:
+  type: article
+  title: Machine learning model predicts key outcomes after pancreaticoduodenectomy
+  authors:
+    - family-names: Han
+      given-names: J.S.
+    - family-names: Nehate
+      given-names: C.D.
+    - family-names: Brattain
+      given-names: L.
+    - family-names: Vanterpool
+      given-names: G.
+      name-suffix: Jr.
+    - family-names: Milivojev Covillo
+      given-names: K.
+    - family-names: Ali
+      given-names: M.
+    - family-names: Chmara
+      given-names: M.
+    - family-names: Eid
+      given-names: M.K.
+    - family-names: Ibrahim
+      given-names: S.
+    - family-names: Ross
+      given-names: S.B.
+  journal: HPB
+  volume: 28
+  issue: S1
+  start: S151
+  year: 2026
+  issn: 1365-182X
+  doi: 10.1016/j.hpb.2026.04.254
+  publisher:
+    name: Elsevier

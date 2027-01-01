@@ -1,0 +1,23 @@
+# Patient data and anything derived from it
+*.[xX][lL][sS]*
+*.[cC][sS][vV]
+*.[tT][sS][vV]
+*.[oO][dD][sS]
+*.joblib
+*.zip
+.~lock.*
+data/
+outputs/
+shap.png
+curves.png
+drivers.png
+comparison.png
+metrics.json
+calculator.json
+
+__pycache__/
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+catboost_info/

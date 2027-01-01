@@ -1,0 +1,44 @@
+[
+  {"section": "Patient", "fields": [
+    {"column": "Age (at time of surgery) (years)", "label": "Age", "unit": "years", "min": 18, "max": 100},
+    {"column": "Sex (M/F)", "label": "Sex", "options": [["Female", 0], ["Male", 1]]},
+    {"column": "BMI (kg/m^2)", "label": "BMI", "unit": "kg/m²", "min": 12, "max": 70}
+  ]},
+  {"section": "Comorbidities", "fields": [
+    {"column": "ASA Classification", "label": "ASA class", "options": [["1", 1], ["2", 2], ["3", 3], ["4", 4], ["5", 5]]},
+    {"column": "Charlson Comorbidity Index", "label": "Charlson Comorbidity Index", "min": 0, "max": 20},
+    {"column": "Diabetes (Y/N)", "label": "Diabetes"},
+    {"column": "Hypertension", "label": "Hypertension"},
+    {"column": "Pancreatitis (y/n)", "label": "Pancreatitis"},
+    {"column": "Smoking (Y/N)", "label": "Smoking"},
+    {"column": "Alcoholism (Y/N)", "label": "Alcoholism"}
+  ]},
+  {"section": "History", "fields": [
+    {"column": "Family History of Cancer (Y/N)", "label": "Family history of cancer"},
+    {"column": "Prior Abdominal Operation (Y/N)", "label": "Earlier abdominal operation"},
+    {"column": "Prior RUQ/Foregut Operation", "label": "Earlier right upper quadrant or foregut operation"}
+  ]},
+  {"section": "Tumour and imaging", "fields": [
+    {"column": "Pre-op Tumor Size (cm)", "label": "Tumour size on imaging", "unit": "cm", "min": 0, "max": 20, "help": "Enter 0 if no mass is visible."},
+    {"column": "Dilation of Pancreatic Duct (mm)", "label": "Pancreatic duct diameter", "unit": "mm", "min": 0, "max": 40},
+    {"column": "Evidence of CT Nodal Disease", "label": "Enlarged nodes on CT"},
+    {"column": "Evidence of CT Vascular Involvement", "label": "Vascular involvement on CT"},
+    {"column": "Bile duct Stricture", "label": "Bile duct stricture"}
+  ]},
+  {"section": "Blood tests", "fields": [
+    {"column": "T. Bili", "label": "Total bilirubin", "unit": "mg/dL", "min": 0, "max": 60, "units": [["mg/dL", 1], ["µmol/L", 17.1]]},
+    {"column": "Jaundice", "label": "Jaundice"},
+    {"column": "CA 19-9 (Initial Diagnosis)", "label": "CA 19-9 at diagnosis", "unit": "U/mL", "min": 0, "max": 100000}
+  ]},
+  {"section": "Treatment plan", "fields": [
+    {"column": "Neoadjuvant Therapy (Y/N)", "label": "Neoadjuvant therapy"},
+    {"column": "Tampa Score", "label": "Tampa difficulty score", "min": 0, "max": 50}
+  ]},
+  {"section": "After surgery", "optional": "Only once the operation is over. Filling in any of these switches to the model that includes the operation.", "fields": [
+    {"column": "Estimated Blood Loss (EBL) (mL)", "label": "Blood loss", "unit": "mL", "min": 0, "max": 20000},
+    {"column": "Operative Duration (minutes)", "label": "Operation time", "unit": "minutes", "min": 10, "max": 1500},
+    {"column": "Unplanned Conversion to 'Open' (Y/N)", "label": "Converted to open surgery"},
+    {"column": "Intraoperative Complications (Y/N)", "label": "Complication during the operation"},
+    {"column": "Portovenous Resection", "label": "Portal or mesenteric vein resection"}
+  ]}
+]

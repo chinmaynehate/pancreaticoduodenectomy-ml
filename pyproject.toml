@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pd-outcomes"
+description = "Machine learning prediction of outcomes after pancreaticoduodenectomy (Whipple procedure)"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Chinmay Nehate" }]
+keywords = [
+  "pancreaticoduodenectomy", "whipple", "pancreatic-cancer", "postoperative-complications",
+  "clinical-prediction", "xgboost", "catboost", "shap",
+]
+dynamic = ["version"]
+dependencies = [
+  "catboost>=1.2.10",
+  "imbalanced-learn>=0.14",
+  "joblib",
+  "matplotlib>=3.9",
+  "numpy>=2",
+  "openpyxl>=3.1",
+  "pandas>=2.2",
+  "scikit-learn>=1.10",
+  "scipy",
+  "shap>=0.48",
+  "threadpoolctl",
+  "xgboost>=3",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+pd-outcomes = "pd_outcomes.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "pd_outcomes.__version__" }
+
+[tool.setuptools.package-data]
+pd_outcomes = ["schema.json", "app/*.json", "app/*.html", "app/*.css", "app/*.js", "app/*.woff2", "app/FONT-LICENSE.txt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

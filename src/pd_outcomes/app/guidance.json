@@ -1,0 +1,17 @@
+[
+  {"column": "Pre-op Tumor Size (cm)", "at_most": 2, "title": "Small or no visible tumour",
+   "text": "In the study, 26% of these patients had a major complication, against 9% with larger tumours. A small tumour does not mean a low-risk operation.",
+   "evidence": "Study hospital only. No other cohort recorded it."},
+  {"column": "T. Bili", "above": 3, "title": "Bilirubin above 3 mg/dL",
+   "text": "In the study, 27% of these patients had a major complication, against 12%. This is not a reason to drain every patient: in a randomised trial, routine drainage before surgery increased serious complications.",
+   "evidence": "Not seen in the two other cohorts that recorded it."},
+  {"column": "Dilation of Pancreatic Duct (mm)", "at_most": 3, "title": "Pancreatic duct of 3 mm or less",
+   "text": "In the study, 24% of these patients had a major complication, against 13% with wider ducts. A narrow duct is a known risk factor for pancreatic fistula.",
+   "evidence": "Also seen in both other cohorts that recorded it."},
+  {"column": "ASA Classification", "at_least": 3, "title": "ASA class 3 or higher",
+   "text": "In the study, 17% of these patients had a major complication, against 11%.",
+   "evidence": "Also seen in all three other cohorts that recorded it."},
+  {"column": "Sex (M/F)", "at_least": 1, "title": "Male sex",
+   "text": "In the study, 20% of men had a major complication, against 11% of women.",
+   "evidence": "Also seen in four of the five other cohorts that recorded it."}
+]
